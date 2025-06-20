@@ -1,0 +1,33 @@
+{
+  "project": "Task Manager",
+  "author": "Sathya",
+  "version": "1.0.3",
+  "features": [
+    "Create tasks",
+    "Edit tasks",
+    "Delete tasks",
+    "Filter by category",
+    "Set due dates"
+  ],
+  "settings": {
+    "theme": "dark",
+    "notifications": true,
+    "language": "en-US"
+  },
+  "tasks": [
+    {
+      "id": 101,
+      "title": "Refactor login flow",
+      "status": "in-progress",
+      "priority": "high",
+      "due_date": "2025-06-25"
+    },
+    {
+      "id": 102,
+      "title": "Update API documentation",
+      "status": "pending",
+      "priority": "medium",
+      "due_date": "2025-06-28"
+    }
+  ]
+}
